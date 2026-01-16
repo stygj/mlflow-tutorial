@@ -17,15 +17,18 @@ services:
     container_name: mlflow
     ports:
       - "5050:5000"
+    
     environment:
       - AWS_ACCESS_KEY_ID=admin
       - AWS_SECRET_ACCESS_KEY=password
       - MLFLOW_S3_ENDPOINT_URL=http://minio:9000
       - MLFLOW_S3_IGNORE_TLS=true
+    volumes:
+      - ./mlflow_data:/mlflow
     working_dir: /mlflow
     command: >
       bash -c "pip install boto3 botocore &&
       mlflow server 
-      --backend-store-uri sqlite:///mlflow.db 
+      --backend-store-uri sqlite:////mlflow/mlflow.db
       --default-artifact-root s3://mlflow/ 
       --host 0.0.0.0"

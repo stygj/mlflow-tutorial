@@ -220,3 +220,5 @@ __marimo__/
 **mlflow_data**
 **mlflow_output**
 **model_output**
+
+.DS_Store
