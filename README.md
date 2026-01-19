@@ -42,3 +42,20 @@ docker-compose up -d
 # jupyter notebook kernel 선택
 mlflow_tutorial.ipynb # select kernel .venv 어쩌구 선택
 ~~~
+
+# 학습 순서
+1. kcELECTRA-toxic-detector Fine Tunning 및 실험 결과 mlflow에 업로드
+
+   학습 자료 : mlflow_tutorial_expreiment.ipynb, train.csv, test.csv
+
+2. 실험 결과가 좋은 모델을 선정하여 Model Registry에 등록, Production으로 배포
+
+   학습 자료 : mlflow_tutorial_registry.ipynb
+
+3. mlflow에 배포된 모델을 내려받아 추론
+
+   학습 자료 : mlflow_tutorial_registry.ipynb
+
+
+# 다음 학습
+- mlflow를 활용하여 모델 서빙

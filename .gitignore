@@ -217,8 +217,13 @@ __marimo__/
 .streamlit/secrets.toml
 
 # mlflow
-**mlflow_data**
-**mlflow_output**
-**model_output**
+mlflow_data*
+mlflow_output*
+mlruns*
+mlflow.db
 
 .DS_Store
+
+# model
+model_output*
+local_model*
